@@ -17,5 +17,5 @@ jobs:
       - uses: jdx/mise-action@v5
       - run: bundle install
       - run: npm ci
-      # Jekyll で生成した HTML を w3c-html-validator で検証する
+      # Jekyll でサイトを生成し、Tailwind CSS が出力されているか確かめる
       - run: mise run validate

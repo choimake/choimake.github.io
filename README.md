@@ -34,7 +34,7 @@ First, run `mise run serve`
 
 Second, edit code
 
-Third, build and validate the generated HTML.
+Third, build the site and check that the generated stylesheet exists.
 ```
 mise run validate
 ```
