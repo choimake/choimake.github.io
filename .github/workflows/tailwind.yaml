@@ -1,4 +1,4 @@
-name: html-validator
+name: tailwind
 
 on:
   pull_request:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 jobs:
-  html-validate:
+  tailwind-build:
     runs-on: ubuntu-latest
 
     steps:
